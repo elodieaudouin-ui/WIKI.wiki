@@ -4,9 +4,8 @@ Bienvenue sur la documentation officielle de **PREMIER WIKI**.
 
 ## 📚 Documentation
 
-- [🚀 Getting Started](Getting-Started)
 - [⚙️ Installation](Installation)
-- [🔧 Configuration](Configuration)
+- [🔧 Usage](Usage)
 - [📖 API Reference](API-Reference)
 
 ## 🔗 Liens utiles
