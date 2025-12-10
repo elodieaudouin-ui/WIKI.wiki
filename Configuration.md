@@ -1,9 +1,11 @@
-# CONFIGURATION
+# **CONFIGURATION**
 
 * ETAPE 1
 * ETAPE 2
 * ETAPE 3
 
+
+## Diagramme de flux exemple
 ```mermaid
 graph TD
     A[Début] --> B{Utilisateur connecté?}
