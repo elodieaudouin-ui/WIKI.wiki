@@ -1,6 +1,6 @@
-# Nom du Projet
+# PREMIER WIKI
 
-Bienvenue sur la documentation officielle de **Nom du Projet**.
+Bienvenue sur la documentation officielle de **PREMIER WIKI**.
 
 ## 📚 Documentation
 
