@@ -1,4 +1,4 @@
-# **CONFIGURATION**
+# **USAGE**
 
 * ETAPE 1
 * ETAPE 2
